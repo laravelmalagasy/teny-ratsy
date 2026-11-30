@@ -7,47 +7,138 @@
     "sentences": "kindindrenin'ity",
     "variants": [
       "kdj",
-      "knd",
-      "kndj",
-      "kindinrenty",
-      "kindindre",
+      "kdnv",
+      "kdrnty",
+      "kididrenty",
+      "kidinalika",
+      "kidindrazana",
+      "kidj",
+      "kidjen",
+      "kidnalika",
+      "kidnvanty",
+      "kidnvaty",
+      "kindin'amboa",
       "kindin'apondra",
-      "voakindindreniny",
+      "kindinalika",
+      "kindinamboa",
+      "kindinava",
+      "kindinavany",
+      "kindindrazana",
+      "kindindre",
       "kindindreniny",
+      "kindindrenreto",
+      "kindinrenty",
+      "kindinva",
+      "kindinvanty",
+      "kindinvany",
+      "kindnaliaka",
+      "kindnalika",
+      "kindnmby",
+      "kindnvanty",
+      "kindnvany",
+      "kindy",
+      "kindy pory",
+      "kindy pr",
+      "knd",
+      "knddrny",
+      "kndj",
+      "kndjty",
+      "kndnvn",
+      "kndr",
+      "kndrn",
+      "lindinakika",
+      "lindnakika",
       "sininjeniny",
-      "kindy"
+      "voakindindreniny",
+      "vokidindreniny"
     ]
   },
   {
     "sentences": "kimasoniny",
-    "variants": ["kms-ty", "kimasonin-ty", "kimasonin'ty", "kindasoniny"]
+    "variants": [
+      "kimasonin'ty",
+      "kimasonin-ty",
+      "kimasonreto",
+      "kindasoniny",
+      "kitasoniny",
+      "kms-ty"
+    ]
   },
   {
     "sentences": "lelena",
-    "variants": ["lele", "voalelimboay", "lelena ty"]
+    "variants": [
+      "lele",
+      "lelena ty",
+      "lelenabavy",
+      "lln",
+      "llnbv",
+      "llnty",
+      "lnb",
+      "voalelimboay"
+    ]
   },
   {
     "sentences": "lenamboa",
-    "variants": ["lnb", "lelenamboa", "lenamboarazana", "lenamboaraza", "lenboa"]
+    "variants": [
+      "lelenamboa",
+      "lenamboaraza",
+      "lenamboarazana",
+      "lenboa",
+      "lnb"
+    ]
   },
   {
     "sentences": "mihinan'ny amaniny",
-    "variants": ["mnmn", "maneman", "minaneman"]
+    "variants": ["maneman", "minaneman", "mnmn", "neman"]
   },
   {
     "sentences": "mahasosopory",
-    "variants": ["msspr", "sspr", "sosopory", "pory", "forintsamoina"]
+    "variants": ["masosososopory", "msspr", "sosopory", "sspr"]
+  },
+  {
+    "sentences": "pory",
+    "variants": [
+      "alika pory",
+      "alika pr",
+      "be pory",
+      "be pr",
+      "foringana",
+      "forinomby",
+      "forinosy",
+      "forintsamoina",
+      "foritsamona",
+      "fornangatra",
+      "lah pory",
+      "lah pr",
+      "lisany pory",
+      "lsn pory",
+      "lsn pr",
+      "marikoriko pr",
+      "marikriko pr",
+      "nareo pory",
+      "nareo pr",
+      "pory daholo",
+      "pory le",
+      "pr daholo",
+      "pr daholo",
+      "pr dhl",
+      "pr ee",
+      "pr le",
+      "vendra pory",
+      "vendra pr",
+      "vendrana pory"
+    ]
   },
   {
     "sentences": "tabory",
-    "variants": ["tbr", "botary", "btr"]
+    "variants": ["botary", "btr", "tbr", "voatabory", "votaborindrain"]
   },
   {
     "sentences": "vody eeeeee",
-    "variants": ["vod eeeeee", "vd eeeeee"]
+    "variants": ["vd eeeeee", "vod eeeeee"]
   },
   {
     "sentences": "minono fory",
-    "variants": ["nnfr", "nonofr", "minonofra"]
+    "variants": ["minonofra", "nnfr", "nonofr"]
   }
 ]
